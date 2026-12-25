@@ -2,6 +2,7 @@ package com.crowbuilt.app
 
 import android.app.Activity
 import android.app.AlertDialog
+import android.graphics.Color
 import android.os.Bundle
 import android.view.Gravity
 import android.view.View
@@ -161,8 +162,9 @@ class MainActivity : Activity() {
                 text = title
                 textSize = 13f
                 setTextColor(if (screen == i) CrowDesign.accent else CrowDesign.dim)
-                setBackgroundColor(Color.TRANSPARENT}
+                setBackgroundColor(Color.TRANSPARENT)
                 setOnClickListener { screen = i; render() }
+            }
             val params = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
             bottomBar.addView(btn, params)
         }
