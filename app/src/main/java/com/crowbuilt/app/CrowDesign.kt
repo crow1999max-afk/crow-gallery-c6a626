@@ -74,7 +74,7 @@ object CrowDesign {
                             6.5f * u, paint)
                         canvas.drawLine(15.5f * u, 15.5f * u,
                             21f * u, 21f * u, paint) }
-                    "home", "hero", "primary" -> {
+                    "home", "hero", "primary", "array" -> {
                         val p = Path()
                         p.moveTo(3f * u, 11f * u)
                         p.lineTo(12f * u, 3f * u)
@@ -132,7 +132,7 @@ object CrowDesign {
         d.cornerRadius = radius
         return d
     }
-    fun rtl(view: View) {
-        view.layoutDirection = View.LAYOUT_DIRECTION_RTL
+    fun rtl(v: View) {
+        v.layoutDirection = View.LAYOUT_DIRECTION_RTL
     }
 }
