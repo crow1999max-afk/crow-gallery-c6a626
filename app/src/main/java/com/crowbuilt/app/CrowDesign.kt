@@ -74,7 +74,7 @@ object CrowDesign {
                             6.5f * u, paint)
                         canvas.drawLine(15.5f * u, 15.5f * u,
                             21f * u, 21f * u, paint) }
-                    "home" -> {
+                    "home", "hero", "primary" -> {
                         val p = Path()
                         p.moveTo(3f * u, 11f * u)
                         p.lineTo(12f * u, 3f * u)
@@ -84,7 +84,7 @@ object CrowDesign {
                         p.lineTo(5f * u, 21f * u)
                         p.lineTo(5f * u, 11f * u)
                         p.close(); canvas.drawPath(p, paint) }
-                    "heart" -> {
+                    "heart", "art" -> {
                         val p = Path()
                         p.moveTo(12f * u, 20f * u)
                         p.cubicTo(4f * u, 14f * u, 3f * u,
@@ -96,7 +96,7 @@ object CrowDesign {
                         p.cubicTo(21f * u, 9f * u, 20f * u,
                             14f * u, 12f * u, 20f * u)
                         canvas.drawPath(p, paint) }
-                    "cart" -> {
+                    "cart", "input" -> {
                         canvas.drawLine(2f * u, 3f * u,
                             5f * u, 3f * u, paint)
                         canvas.drawLine(5f * u, 3f * u,
@@ -111,7 +111,7 @@ object CrowDesign {
                             1.6f * u, fill)
                         canvas.drawCircle(17f * u, 20f * u,
                             1.6f * u, fill) }
-                    "chart" -> {
+                    "chart", "chip", "ghost" -> {
                         canvas.drawLine(4f * u, 20f * u,
                             20f * u, 20f * u, paint)
                         listOf(7f to 12f, 12f to 6f, 17f to 15f)
@@ -132,7 +132,7 @@ object CrowDesign {
         d.cornerRadius = radius
         return d
     }
-    fun rtl(v: View) {
-        v.layoutDirection = View.LAYOUT_DIRECTION_RTL
+    fun rtl(view: View) {
+        view.layoutDirection = View.LAYOUT_DIRECTION_RTL
     }
 }
