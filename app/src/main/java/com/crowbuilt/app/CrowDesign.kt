@@ -29,7 +29,6 @@ object CrowDesign {
     val chip = Color.rgb(55, 30, 42)
     val art = Color.rgb(80, 40, 60)
     val ghost = Color.rgb(100, 100, 100)
-    val array = intArrayOf(224, 27, 60)
 
     const val spaceS = 8; const val spaceM = 16; const val spaceL = 24
     const val radius = 20f; const val touchMin = 48
